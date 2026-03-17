@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Centro Automotivo Nadinho</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--bg:#0b0b0d;
+--card:#151518;
+--accent:#ff7a00;
+--text:#eaeaf0;
+--muted:#9d9da6;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:"Source Sans 3",sans-serif;
+background:var(--bg);
+color:var(--text);
+line-height:1.6;
+}
+
+h1,h2,h3{
+font-family:"Outfit",sans-serif;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:40px 20px;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+backdrop-filter:blur(10px);
+background:rgba(0,0,0,.75);
+border-bottom:1px solid rgba(255,255,255,.05);
+z-index:999;
+}
+
+nav .nav-inner{
+display:flex;
+justify-content:space-between;
+align-items:center;
+max-width:1100px;
+margin:auto;
+padding:15px 20px;
+}
+
+nav a{
+color:var(--text);
+text-decoration:none;
+margin-left:20px;
+transition:.3s;
+}
+
+nav a:hover{
+color:var(--accent);
+}
+
+/* HERO COM IMAGEM */
+
+.hero{
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+background:
+linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.8)),
+url("https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?q=80&w=1920&auto=format&fit=crop");
+background-size:cover;
+background-position:center;
+}
+
+.hero-content{
+max-width:700px;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+.hero p{
+color:#d0d0d6;
+}
+
+.buttons{
+margin-top:25px;
+}
+
+.btn{
+display:inline-block;
+padding:12px 22px;
+margin:6px;
+border-radius:6px;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+.primary{
+background:var(--accent);
+color:#000;
+}
+
+.secondary{
+border:1px solid var(--accent);
+color:var(--accent);
+}
+
+.btn:hover{
+transform:translateY(-2px);
+box-shadow:0 6px 25px rgba(255,122,0,.4);
+}
+
+.section-title{
+font-size:32px;
+margin-bottom:25px;
+}
+
+.card{
+background:var(--card);
+padding:25px;
+border-radius:10px;
+border:1px solid rgba(255,255,255,.05);
+transition:.35s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+border-color:var(--accent);
+box-shadow:0 10px 30px rgba(0,0,0,.6);
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.badge{
+display:inline-block;
+padding:6px 12px;
+border-radius:20px;
+background:#1e1e23;
+margin:4px;
+font-size:13px;
+}
+
+footer{
+text-align:center;
+padding:40px 20px;
+border-top:1px solid rgba(255,255,255,.05);
+margin-top:40px;
+color:var(--muted);
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:14px 18px;
+border-radius:30px;
+font-weight:600;
+text-decoration:none;
+box-shadow:0 6px 25px rgba(0,0,0,.4);
+z-index:1000;
+}
+
+.fade{
+opacity:0;
+transform:translateY(30px);
+transition:1s;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+@media(max-width:700px){
+
+.hero h1{
+font-size:34px;
+}
+
+.hero{
+height:80vh;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="nav-inner">
+
+<strong>Nadinho Auto Center</strong>
+
+<div>
+<a href="#sobre">Sobre</a>
+<a href="#servicos">Serviços</a>
+<a href="#contato">Contato</a>
+</div>
+
+</div>
+</nav>
+
+<header class="hero">
+
+<div class="hero-content fade">
+
+<h1>Centro Automotivo Nadinho</h1>
+
+<p>
+Especialistas em diagnóstico automotivo, alinhamento 3D e manutenção completa para manter seu veículo seguro e em perfeito funcionamento.
+</p>
+
+<div class="buttons">
+
+<a href="#servicos" class="btn primary">Ver Serviços</a>
+
+<a href="tel:+557996765148" class="btn secondary">Ligar Agora</a>
+
+</div>
+
+</div>
+
+</header>
+
+<main>
+
+<section id="sobre" class="container fade">
+
+<h2 class="section-title">Sobre</h2>
+
+<div class="card">
+
+<p>
+
+O Centro Automotivo Nadinho oferece serviços especializados em manutenção automotiva, diagnóstico eletrônico e revisão completa de veículos.
+
+Utilizamos equipamentos modernos como scanner automotivo e alinhamento 3D para garantir precisão e qualidade em cada serviço realizado.
+
+Nosso objetivo é entregar confiança, segurança e qualidade para cada cliente.
+
+</p>
+
+<br>
+
+<div>
+
+<span class="badge">Diagnóstico Automotivo</span>
+<span class="badge">Alinhamento 3D</span>
+<span class="badge">Scanner Automotivo</span>
+<span class="badge">Revisão Completa</span>
+<span class="badge">Manutenção Preventiva</span>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="servicos" class="container fade">
+
+<h2 class="section-title">Serviços</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Diagnóstico com Scanner</h3>
+<p>Identificação precisa de falhas eletrônicas e mecânicas.</p>
+</div>
+
+<div class="card">
+<h3>Alinhamento 3D</h3>
+<p>Correção da geometria da suspensão e estabilidade.</p>
+</div>
+
+<div class="card">
+<h3>Revisão Completa</h3>
+<p>Verificação completa do motor, freios e suspensão.</p>
+</div>
+
+<div class="card">
+<h3>Manutenção Preventiva</h3>
+<p>Serviços periódicos para evitar problemas futuros.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contato" class="container fade">
+
+<h2 class="section-title">Contato</h2>
+
+<div class="card">
+
+<p><strong>Telefone / WhatsApp</strong><br>
+(79) 99676-5148</p>
+
+<br>
+
+<p><strong>Endereço</strong><br>
+Rua Vinícius de Moraes N36<br>
+Marivan – Aracaju – Brasil<br>
+CEP 49039-080</p>
+
+<br>
+
+<a href="https://wa.me/557996765148" class="btn primary">
+Falar no WhatsApp
+</a>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>© 2026 Centro Automotivo Nadinho</p>
+
+<p>Aracaju • Sergipe</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/557996765148">
+WhatsApp
+</a>
+
+<script>
+
+const observer = new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("show")
+}
+})
+})
+
+document.querySelectorAll(".fade").forEach(el=>{
+observer.observe(el)
+})
+
+document.querySelectorAll('a[href^="#"]').forEach(anchor=>{
+anchor.addEventListener("click",function(e){
+e.preventDefault()
+
+document.querySelector(this.getAttribute("href"))
+.scrollIntoView({
+behavior:"smooth"
+})
+})
+})
+
+</script>
+
+</body>
+</html>
